@@ -69,7 +69,7 @@ nav {
 .ph-sub { font-size: 16px; color: rgba(255,255,255,0.76); max-width: 760px; }
 
 main { max-width: var(--max); margin: 0 auto; padding: 3.5rem 2rem 5rem; }
-.summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 2rem; }
+.summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 14px; margin-bottom: 2rem; }
 .summary-card {
   background: var(--white); border: 1px solid var(--s100);
   border-radius: var(--radius); padding: 1.15rem 1.25rem;
@@ -190,13 +190,20 @@ footer { background: var(--g900); padding: 3rem 2rem; }
     <p class="ph-label">Student Honors</p>
     <h1 class="ph-title zh">學生歷年榮譽榜</h1>
     <h1 class="ph-title en">Student Honors</h1>
-    <p class="ph-sub zh">整理 TraitMap Lab 學生在大專生研究計畫、研討會海報與論文獎項上的成果，呈現學生從研究提案、成果發表到專業肯定的成長軌跡。</p>
-    <p class="ph-sub en">A record of TraitMap Lab student achievements across undergraduate research projects, award-winning posters, and thesis awards.</p>
+    <p class="ph-sub zh">記錄 TraitMap Lab 學生獲得的博士生獎學金、大專生研究計畫、海報與論文獎項。</p>
+    <p class="ph-sub en">Doctoral scholarships, undergraduate research projects, poster awards, and thesis awards earned by TraitMap Lab students.</p>
   </div>
 </header>
 
 <main>
   <section class="summary-grid" aria-label="Honor summary">
+    <article class="summary-card">
+      <p class="summary-kicker zh">博士生獎學金</p>
+      <p class="summary-kicker en">Doctoral Scholarships</p>
+      <div class="summary-number">2</div>
+      <p class="summary-text zh">國科會與教育部博士生獎學金</p>
+      <p class="summary-text en">NSTC and Ministry of Education scholarships</p>
+    </article>
     <article class="summary-card">
       <p class="summary-kicker zh">大專生計畫</p>
       <p class="summary-kicker en">Undergraduate Projects</p>
@@ -218,6 +225,43 @@ footer { background: var(--g900); padding: 3rem 2rem; }
       <p class="summary-text zh">最佳植物學碩士論文佳作</p>
       <p class="summary-text en">Best M.S. thesis honorable mentions</p>
     </article>
+  </section>
+
+  <section class="section-block" id="doctoral-scholarships">
+    <div class="section-head">
+      <div>
+        <p class="section-label">Scholarships</p>
+        <h2 class="section-title zh">博士生獎學金</h2>
+        <h2 class="section-title en">Doctoral Scholarships</h2>
+      </div>
+      <span class="section-count">2</span>
+    </div>
+    <div class="honor-list">
+      <article class="honor-item">
+        <div>
+          <div class="honor-year">2026</div>
+          <div class="honor-type zh">115年度</div>
+        </div>
+        <div>
+          <h3 class="honor-title zh">李崇瑋</h3>
+          <h3 class="honor-title en">Chong-Wei Lee</h3>
+          <p class="honor-topic zh">國家科學及技術委員會博士生研究獎學金</p>
+          <p class="honor-topic en">NSTC Doctoral Student Research Scholarship</p>
+        </div>
+      </article>
+      <article class="honor-item">
+        <div>
+          <div class="honor-year">2026</div>
+          <div class="honor-type zh">115年度</div>
+        </div>
+        <div>
+          <h3 class="honor-title zh">朱哲翰</h3>
+          <h3 class="honor-title en">Che-Han Chu</h3>
+          <p class="honor-topic zh">教育部博士生獎學金</p>
+          <p class="honor-topic en">Ministry of Education Doctoral Student Scholarship</p>
+        </div>
+      </article>
+    </div>
   </section>
 
   <section class="section-block" id="undergraduate-projects">
